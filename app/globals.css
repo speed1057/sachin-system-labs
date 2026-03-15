@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	color-scheme: dark;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	min-height: 100%;
+}
+
+body {
+	margin: 0;
+	background-color: #0b0f14;
+	background-image:
+		radial-gradient(circle at top, rgba(0, 212, 255, 0.18), transparent 28%),
+		linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+		linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+	background-size:
+		auto,
+		30px 30px,
+		30px 30px;
+	color: #ecf8ff;
+	font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+button,
+a,
+input,
+textarea {
+	transition: all 180ms ease;
+}
+
+.react-flow__node {
+	background: rgba(16, 24, 34, 0.96);
+	border: 1px solid rgba(0, 212, 255, 0.22);
+	color: #ecf8ff;
+	border-radius: 16px;
+	box-shadow: 0 0 24px rgba(0, 212, 255, 0.12);
+}
+
+.react-flow__edge-path {
+	stroke: #00d4ff;
+	stroke-width: 2;
+}
+
+.react-flow__controls,
+.react-flow__minimap {
+	background: rgba(16, 24, 34, 0.92);
+	border: 1px solid rgba(0, 212, 255, 0.18);
+}
+
+::selection {
+	background: rgba(0, 212, 255, 0.35);
+	color: #ffffff;
+}
